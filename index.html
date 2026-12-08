@@ -457,6 +457,7 @@
   .vokabel{border-bottom:2px dotted var(--tuerkis);cursor:help;position:relative;white-space:nowrap}
   .vokabel::after{content:"🇪🇸 " attr(data-es);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(5px);background:var(--tuerkis);color:#fff;font-size:.8rem;font-style:normal;font-weight:500;padding:.3rem .6rem;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:.2s;z-index:10;font-family:'DM Sans',sans-serif;letter-spacing:0;text-transform:none;line-height:1.3;text-shadow:none}
   .vokabel:hover::after,.vokabel.zeigen::after{opacity:1;transform:translateX(-50%)}
+  .vokabel{border-bottom:none;cursor:auto}.vokabel::after{display:none}
 
   /* Botón de salto temporal y efecto */
   #zeitsprung{position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;width:3.6rem;height:3.6rem;border-radius:50%;border:none;background:var(--rot);color:#fff;font-size:1.6rem;box-shadow:0 8px 20px rgba(214,69,61,.45);transition:transform .3s}
